@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Car Restoration Quote | UAE Refurb Motors</title>
+    <meta name="description" content="Request a multi-step quote for car refurbishment and restoration in Dubai and UAE. Upload photos and get a fast premium estimate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"><span class="brand-mark">RM</span><span>UAE Refurb Motors</span></a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><span class="hamburger" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary active" href="quote.html">Get Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <p class="kicker">Multi-Step Quote Request</p>
+          <h1 class="section-title">Request a Tailored Restoration Quote</h1>
+          <p>Complete the guided form to share vehicle condition and service needs. Our team will contact you shortly with pricing and next steps.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container quote-layout">
+          <article class="card">
+            <h3>Premium Quote Form</h3>
+            <div class="quote-progress" aria-label="Quote progress steps">
+              <button type="button" class="active">1. Vehicle</button>
+              <button type="button">2. Service</button>
+              <button type="button">3. Damage</button>
+              <button type="button">4. Contact</button>
+              <button type="button">5. Review</button>
+            </div>
+
+            <form id="quoteForm" novalidate>
+              <section class="quote-step active">
+                <div class="form-grid cols-2">
+                  <div>
+                    <label for="make">Make</label>
+                    <input id="make" name="make" placeholder="BMW">
+                    <p class="error-msg" data-error="make"></p>
+                  </div>
+                  <div>
+                    <label for="model">Model</label>
+                    <input id="model" name="model" placeholder="X5">
+                    <p class="error-msg" data-error="model"></p>
+                  </div>
+                  <div>
+                    <label for="year">Year</label>
+                    <input id="year" name="year" type="number" min="1980" max="2026" placeholder="2020">
+                    <p class="error-msg" data-error="year"></p>
+                  </div>
+                  <div>
+                    <label for="condition">Vehicle condition</label>
+                    <select id="condition" name="condition">
+                      <option value="">Select condition</option>
+                      <option>Minor Wear</option>
+                      <option>Moderate Damage</option>
+                      <option>Heavy Damage</option>
+                      <option>Accident-Damaged</option>
+                    </select>
+                    <p class="error-msg" data-error="condition"></p>
+                  </div>
+                  <div>
+                    <label for="mileage">Mileage (km)</label>
+                    <input id="mileage" name="mileage" type="number" placeholder="85000">
+                    <p class="error-msg" data-error="mileage"></p>
+                  </div>
+                </div>
+                <div class="step-actions">
+                  <span></span>
+                  <button class="btn btn-primary" type="button" data-next>Next</button>
+                </div>
+              </section>
+
+              <section class="quote-step">
+                <p>Select one or more required services:</p>
+                <div class="check-grid">
+                  <label class="check-item"><input type="checkbox" name="services" value="Interior restoration">Interior restoration</label>
+                  <label class="check-item"><input type="checkbox" name="services" value="Exterior paint repair">Exterior paint repair</label>
+                  <label class="check-item"><input type="checkbox" name="services" value="Full refurbishment">Full refurbishment</label>
+                  <label class="check-item"><input type="checkbox" name="services" value="Detailing">Detailing</label>
+                  <label class="check-item"><input type="checkbox" name="services" value="Accident repair">Accident repair</label>
+                  <label class="check-item"><input type="checkbox" name="services" value="Other">Other</label>
+                </div>
+                <p class="error-msg" data-error="services"></p>
+                <div class="step-actions">
+                  <button class="btn btn-outline" type="button" data-prev>Back</button>
+                  <button class="btn btn-primary" type="button" data-next>Next</button>
+                </div>
+              </section>
+
+              <section class="quote-step">
+                <div class="form-grid">
+                  <div>
+                    <label for="damagePhotos">Upload damage photos</label>
+                    <input id="damagePhotos" name="damagePhotos" type="file" accept="image/*" multiple>
+                    <div id="uploadPreview" class="upload-preview"></div>
+                  </div>
+                  <div>
+                    <label for="damageDetails">Describe problem</label>
+                    <textarea id="damageDetails" name="damageDetails" rows="4" placeholder="Explain visible damage, paint issues, interior wear, and specific concerns."></textarea>
+                    <p class="error-msg" data-error="damageDetails"></p>
+                  </div>
+                  <div>
+                    <label for="urgency">Select urgency</label>
+                    <select id="urgency" name="urgency">
+                      <option value="">Choose urgency</option>
+                      <option>Standard (within 7 days)</option>
+                      <option>Priority (within 72 hours)</option>
+                      <option>Urgent (within 24 hours)</option>
+                    </select>
+                    <p class="error-msg" data-error="urgency"></p>
+                  </div>
+                </div>
+                <div class="step-actions">
+                  <button class="btn btn-outline" type="button" data-prev>Back</button>
+                  <button class="btn btn-primary" type="button" data-next>Next</button>
+                </div>
+              </section>
+
+              <section class="quote-step">
+                <div class="form-grid cols-2">
+                  <div>
+                    <label for="name">Name</label>
+                    <input id="name" name="name" placeholder="Full name">
+                    <p class="error-msg" data-error="name"></p>
+                  </div>
+                  <div>
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" placeholder="Your phone">
+                    <p class="error-msg" data-error="phone"></p>
+                  </div>
+                  <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com">
+                    <p class="error-msg" data-error="email"></p>
+                  </div>
+                  <div>
+                    <label for="emirate">Location</label>
+                    <select id="emirate" name="emirate">
+                      <option value="">Select emirate</option>
+                      <option>Dubai</option>
+                      <option>Abu Dhabi</option>
+                      <option>Sharjah</option>
+                      <option>Ajman</option>
+                      <option>Ras Al Khaimah</option>
+                      <option>Fujairah</option>
+                      <option>Umm Al Quwain</option>
+                    </select>
+                    <p class="error-msg" data-error="emirate"></p>
+                  </div>
+                </div>
+                <div class="step-actions">
+                  <button class="btn btn-outline" type="button" data-prev>Back</button>
+                  <button class="btn btn-primary" type="button" data-next>Review</button>
+                </div>
+              </section>
+
+              <section class="quote-step">
+                <h4>Review your request</h4>
+                <ul class="review-list" id="reviewList"></ul>
+                <div class="step-actions">
+                  <button class="btn btn-outline" type="button" data-prev>Edit</button>
+                  <button class="btn btn-primary" type="submit">Submit Request</button>
+                </div>
+              </section>
+
+              <p class="success-state" id="successState"></p>
+            </form>
+          </article>
+
+          <aside class="card">
+            <h3>Need Immediate Assistance?</h3>
+            <p>Our advisors can guide you instantly and prioritize urgent accident cases.</p>
+            <p><strong>Email:</strong> <a href="mailto:quotes@uaerefurb.ae">quotes@uaerefurb.ae</a></p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-top">
+        <div class="footer-intro">
+          <p class="kicker">UAE Refurb Motors</p>
+          <h3>Crafting Showroom-Grade Restorations Since 2014</h3>
+          <p>Premium refurbishment, interior restoration, detailing, and accident recovery for owners across Dubai and the UAE.</p>
+          <div class="footer-badges">
+            <span>4,900+ Cars Restored</span>
+            <span>Dubai HQ</span>
+            <span>5-Star Rated</span>
+          </div>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Specialties</h4>
+            <ul>
+              <li><a href="services.html">Full Refurbishment</a></li>
+              <li><a href="services.html">Interior Restoration</a></li>
+              <li><a href="services.html">Accident Repair</a></li>
+              <li><a href="services.html">Paint Correction</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:quotes@uaerefurb.ae">quotes@uaerefurb.ae</a></li>
+              <li><a href="contact.html">Al Quoz, Dubai</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <small>Copyright <span data-current-year></span> UAE Refurb Motors. All rights reserved.</small>
+        <p class="footer-credit">Designed and Developed by <a href="https://designstodevelop.com" target="_blank" rel="noopener">DesignsToDevelop.com</a></p>
+        <a class="footer-cta" href="quote.html">Request Priority Quote</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/quote.js" defer></script>
+  </body>
+</html>
