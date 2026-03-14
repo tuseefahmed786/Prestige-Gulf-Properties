@@ -1,22 +1,34 @@
-# UAE-CAR
+# Prestige Gulf Properties
 
-Premium static website for UAE Refurb Motors (car refurbishment and restoration services in Dubai and UAE).
+Premium real estate marketing website for Prestige Gulf Properties, a UAE-focused luxury property brokerage.
+
+Tech stack:
+
+- React (Vite)
+- Tailwind CSS
+- React Router
+- Framer Motion
 
 ## Run locally
 
 ```bash
-python3 -m http.server 8080
+npm install
+npm run dev
 ```
 
-Open http://localhost:8080
+Open http://localhost:5173
 
-## Deploy on Vercel
+## Production build
 
-1. Push this repository to GitHub.
-2. In Vercel, import the GitHub repository.
-3. Framework Preset: Other.
-4. Build Command: (leave empty)
-5. Output Directory: (leave empty)
-6. Deploy.
+```bash
+npm run build
+npm run preview
+```
 
-This is a static site and needs no build step.
+## Pages
+
+- Home page with hero, stats, developments, and listings
+- Property details page with gallery, map, and contact CTAs
+- ROI calculator page for investment modeling
+- Contact / callback lead capture page
+# Prestige-Gulf-Properties
