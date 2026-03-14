@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>/index.html</loc></url>
-  <url><loc>/services.html</loc></url>
-  <url><loc>/gallery.html</loc></url>
-  <url><loc>/about.html</loc></url>
-  <url><loc>/contact.html</loc></url>
-  <url><loc>/quote.html</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/roi-calculator</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/contact</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/property/emirates-one-premium-1br-apartment</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/property/emirates-one-deluxe-2br-apartment</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/property/emirates-one-signature-3br-apartment</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/property/the-s-sky-collection-penthouse</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/property/the-s-royal-collection-penthouse</loc></url>
+  <url><loc>https://prestige-gulf-properties.ae/property/verde-by-emirates-eco-apartment</loc></url>
 </urlset>

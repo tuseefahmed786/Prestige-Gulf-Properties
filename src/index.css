@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply font-body bg-brand-ivory text-brand-ink antialiased;
+  background-image: radial-gradient(circle at 10% 10%, rgba(195, 162, 94, 0.22), transparent 35%),
+    radial-gradient(circle at 90% 0%, rgba(24, 24, 24, 0.2), transparent 35%);
+}
+
+.luxury-container {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-title {
+  @apply font-display text-4xl font-semibold tracking-wide text-brand-ink sm:text-5xl;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold uppercase tracking-wider text-brand-ink transition hover:bg-brand-goldSoft;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-brand-gold px-6 py-3 text-sm font-semibold uppercase tracking-wider text-brand-ink transition hover:bg-brand-gold/15;
+}
+
+.card-glass {
+  @apply rounded-3xl border border-brand-ink/10 bg-white/90 shadow-luxe backdrop-blur;
+}
+
+.luxury-panel {
+  @apply rounded-3xl border border-brand-gold/25 bg-brand-ink text-white shadow-luxe;
+}
+
+.gold-line {
+  background: linear-gradient(90deg, rgba(195, 162, 94, 0) 0%, rgba(195, 162, 94, 1) 50%, rgba(195, 162, 94, 0) 100%);
+}
